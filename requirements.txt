@@ -1,0 +1,10 @@
+numpy
+matplotlib
+opencv-python
+pillow
+librosa
+torch
+torchvision
+scikit-learn
+rich
+pyminizip

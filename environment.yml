@@ -1,0 +1,16 @@
+name: AdaptiveSimCore
+dependencies:
+  - python=3.10
+  - pip
+  - ipykernel
+  - numpy
+  - matplotlib
+  - opencv-python
+  - pillow
+  - librosa
+  - torch
+  - torchvision
+  - scikit-learn
+  - pip:
+      - rich
+      - pyminizip
